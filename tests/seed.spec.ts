@@ -76,5 +76,6 @@ test('test', async ({ page }) => {
     await page.locator('a').filter({ hasText: data.plant }).click();
 
     await page.getByRole('button', { name: 'Save' }).click();
+    
   }
 });
